@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <script>document.documentElement.className += " js";</script>
+  <meta name="google-site-verification" content="PR1vYF_Y-d6T4qwhD63BkjGGDQyXgI7hjPNSbUQnYP0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="description" content="Md Babul Islam, Research Fellow at ICAR-CNR (Italy). TinyML, edge AI, digital twins, smart buildings and smart agriculture.">
+  <meta name="author" content="Md Babul Islam">
+
+  <!-- Open Graph (for sharing links) -->
+  <meta property="og:title" content="Home">
+  <meta property="og:description" content="Md Babul Islam, Research Fellow at ICAR-CNR (Italy). TinyML, edge AI, digital twins, smart buildings and smart agriculture.">
+  <meta property="og:image" content="https://babulcseian.github.io/assets/img/Babul.jpg">
+  <meta property="og:type" content="website">
+
+  <title>Md Babul Islam</title>
+
+  <!-- Favicon — generated from profile photo -->
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/assets/libs/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/design.css?v=1797376740">
+
+  <!-- Icons -->
+  <script defer src="/assets/libs/fontawesome/all.min.js"></script>
+</head>
+
+  <body class="dv w09">
+    <style>
+/* ── Navbar — matched to lijunrio.github.io/junli's actual colors ── */
+.site-nav-outer{
+  position:sticky;top:0;z-index:1000;
+  background:linear-gradient(135deg,#e8f4fd 0%,#d1e7dd 100%);
+  box-shadow:0 2px 15px rgba(52,152,219,.15);
+  transition:box-shadow .2s ease;
+}
+.site-nav-outer.scrolled{
+  box-shadow:0 4px 20px rgba(52,152,219,.22);
+}
+
+.site-nav{
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;
+  padding:.7rem 1.2rem;
+}
+.site-nav-brand{
+  text-decoration:none;
+  font-size:1.3rem;font-weight:800;color:#2980b9;
+  letter-spacing:-.01em;
+}
+.site-nav-brand:hover{color:#21618c}
+
+.site-nav-links{
+  display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;
+}
+.site-nav-links a{
+  font-size:.92rem;font-weight:700;color:#34495e;
+  text-decoration:none;
+  padding:.4rem .7rem;border-radius:25px;
+  transition:all .25s ease;
+  white-space:nowrap;
+}
+.site-nav-links a:hover{background-color:#3498db;color:#fff;transform:translateY(-2px)}
+.site-nav-links a.active{background-color:#2980b9;color:#fff}
+.site-nav-links a.nav-cv{
+  color:#1f6391;font-weight:700;
+  border:1.5px solid #aed6f1;
+}
+.site-nav-links a.nav-cv:hover{background-color:#3498db;border-color:#3498db;color:#fff}
+
+/* Hamburger (mobile) */
+.nav-toggle{
+  display:none;flex-direction:column;gap:4px;cursor:pointer;
+  padding:.4rem;border:none;background:transparent;
+}
+.nav-toggle span{
+  display:block;width:22px;height:3px;
+  background:#2980b9;border-radius:2px;
+}
+
+@media(max-width:680px){
+  .nav-toggle{display:flex}
+  .site-nav-links{
+    display:none;flex-direction:column;align-items:flex-start;gap:.25rem;
+    width:100%;
+    padding-top:.8rem;margin-top:.6rem;
+    border-top:1px solid rgba(41,128,185,.15);
+  }
+  .site-nav-links.open{display:flex}
+  .site-nav-links a{width:100%}
+  .site-nav-links a.nav-cv{width:auto;margin-top:.3rem}
+}
+</style>
+
+<div class="site-nav-outer" id="site-nav-outer">
+  <nav class="site-nav col-lg-8 mx-auto" role="navigation" aria-label="Main navigation">
+
+    <a class="site-nav-brand" href="/">Md Babul Islam</a>
+
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"
+      onclick="var m=document.getElementById('nav-menu');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open)">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="site-nav-links" id="nav-menu" >
+      
+        
+          
+          <a href="/news"
+            >
+            News
+          </a>
+        
+      
+        
+          
+          <a href="/publications"
+            >
+            Publications
+          </a>
+        
+      
+        
+          <a href="/services"
+            >
+            Services
+          </a>
+        
+      
+        
+          
+          <a href="/work"
+            >
+            Work
+          </a>
+        
+      
+        
+          
+          <a href="/Tutorial"
+            >
+            Tutorial
+          </a>
+        
+      
+        
+          <a class="nav-cv" href="/publications/Md_Babul_Islam_CV_2023.pdf"
+             target="_blank" rel="noopener">CV</a>
+        
+      
+        
+          
+          <a href="/contact"
+            >
+            Contact
+          </a>
+        
+      
+    </div>
+  </nav>
+</div>
+
+
+    <div class="col-lg-8 mx-auto p-3 py-md-5">
+      <!--
+  HOME PAGE
+  =========
+  To update your profile photo: replace the image file at
+    assets/img/Babul.jpg
+  (or change the src on line ~130 to point to any other filename)
+
+  To update memory photos: edit the src paths in the "Memories" section below.
+  All image files are in assets/img/ — use dash-separated names, no spaces.
+  e.g. "Md-Babul-Con.jpg" not "Md Babul Con.jpg"
+-->
+
+<style>
+/* ── Hero: two-column profile layout ─────────────── */
+.hero{display:grid;grid-template-columns:220px 1fr;gap:2rem;
+  align-items:start;margin-bottom:2.5rem}
+.hero-photo-card{
+  background:#fff;border:1px solid var(--blue-light);border-radius:18px;
+  padding:1.4rem 1.1rem;box-shadow:0 4px 20px rgba(41,128,185,.08);
+  display:flex;flex-direction:column;align-items:center;
+  box-sizing:border-box;
+  position:sticky;top:88px}
+.hero-photo-wrap{display:flex;flex-direction:column;align-items:center;gap:.9rem;
+  width:100%}
+.hero-photo{width:160px;height:160px;border-radius:50%;object-fit:cover;
+  border:4px solid var(--blue-light);
+  box-shadow:0 8px 32px rgba(13,148,136,.18);
+  transition:transform .3s,box-shadow .3s}
+.hero-photo:hover{transform:scale(1.03);
+  box-shadow:0 16px 40px rgba(13,148,136,.28)}
+.hero-social{display:flex;flex-direction:column;gap:.5rem;width:100%;max-width:220px}
+.hero-social a{display:flex;align-items:center;gap:.65rem;
+  padding:.55rem .8rem;border-radius:12px;
+  background:#fff;border:1px solid var(--blue-light);
+  color:#2c3e50;font-size:.87rem;font-weight:700;text-decoration:none;
+  transition:background .15s,transform .15s,box-shadow .15s}
+.hero-social a .soc-icon{
+  width:34px;height:34px;flex-shrink:0;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--blue-bg);color:var(--blue);font-size:1.1rem;
+  transition:background .15s,color .15s}
+.hero-social a:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(41,128,185,.15);
+  border-color:var(--blue)}
+.hero-social a:hover .soc-icon{background:var(--blue);color:#fff}
+
+.hero-card-spacer{flex:1;min-height:1rem}
+.hero-card-footer{width:100%;padding-top:1rem;margin-top:.5rem;
+  border-top:1px dashed var(--blue-light);
+  text-align:center;font-size:.8rem;color:#5d7a94;font-weight:600}
+
+.hero-bio{}
+.hero-name{font-size:1.9rem;font-weight:900;color:#2c3e50;margin:0 0 .15rem;line-height:1.2}
+.hero-role{font-size:1rem;color:var(--blue);font-weight:700;margin-bottom:.9rem}
+.hero-bio p{font-size:.97rem;color:#34495e;line-height:1.75;margin:.6rem 0;text-wrap:pretty}
+.hero-bio a{white-space:nowrap;hyphens:manual;-webkit-hyphens:manual;color:var(--blue);font-weight:600;text-decoration:none;border-bottom:1px solid var(--blue-light)}
+.hero-bio a:hover{color:#21618c}
+
+/* Research interest tags */
+.interest-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0}
+.i-tag{padding:.28rem .7rem;border-radius:999px;font-size:.78rem;font-weight:700;
+  background:#eaf6fd;border:1px solid var(--blue-light);color:var(--blue)}
+
+/* Thesis highlight box */
+.thesis-box{margin:.9rem 0;padding:.75rem 1rem;border-radius:10px;
+  background:linear-gradient(135deg,#eaf6fd,#eaf6fd);
+  border-left:4px solid var(--blue);font-size:.93rem}
+.thesis-box .t-label{font-weight:900;color:#21618c;margin-bottom:.25rem}
+.thesis-box .t-title{color:#2c3e50;font-style:italic;line-height:1.5}
+
+/* Current project ticker */
+.ticker{display:flex;align-items:center;gap:.5rem;font-size:.85rem;
+  color:#5d7a94;margin:.5rem 0;padding:.45rem .75rem;
+  border-radius:8px;background:#f8fafc;border:1px solid #e2e8f0}
+.ticker-dot{width:8px;height:8px;border-radius:50%;
+  background:var(--blue);animation:pulse 1.8s infinite}
+.ticker-text{color:#2c3e50;font-weight:600}
+.proj-link i{font-size:.8rem}
+.hero-social a{position:relative;overflow:hidden}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.85)}}
+
+/* Research keywords, grouped */
+.kw-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.1rem 0 1.2rem;
+  padding:1rem 0;border-top:1px solid #e3ecf2;border-bottom:1px solid #e3ecf2}
+.kw h3{font-size:.86rem;font-weight:800;color:#1a5276;margin:0 0 .45rem;display:flex;align-items:center;gap:.45rem}
+.kw h3 i{color:var(--blue);font-size:.85rem;width:16px}
+.kw ul{list-style:none;margin:0;padding:0}
+.kw li{font-size:.88rem;color:#34495e;padding:.18rem 0 .18rem 1.4rem;position:relative}
+.kw li::before{content:"";position:absolute;left:.45rem;top:.72rem;width:5px;height:5px;border-radius:50%;background:#aed6f1}
+@media(max-width:640px){.kw-groups{grid-template-columns:1fr;gap:.8rem}}
+
+/* Current research */
+.current{margin:1.2rem 0 1rem;padding:1.2rem 1.3rem;border-radius:14px;background:#fff;border:1px solid #d6e6f2}
+.cur-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-bottom:.35rem}
+.cur-label{font-size:.82rem;font-weight:800;color:#1a5276}
+.cur-status{display:inline-flex;align-items:center;gap:.4rem;font-size:.76rem;font-weight:700;color:#1e7a46;
+  background:#e8f6ee;padding:.2rem .6rem;border-radius:999px}
+.cur-dot{width:7px;height:7px;border-radius:50%;background:#22a05a;animation:pulse 1.8s infinite}
+.current .cur-title{font-size:1.12rem;font-weight:800;color:#2c3e50;margin:0 0 .5rem}
+.current p{font-size:.94rem;margin:0 0 .7rem}
+.cur-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.cur-list li{display:grid;grid-template-columns:28px 1fr;gap:.55rem;align-items:start;font-size:.9rem;color:#34495e;line-height:1.55}
+.cur-list i{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#eaf6fd;color:#1f6391;font-size:.8rem;margin-top:.05rem}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.85)}}
+
+/* Project quick links */
+.proj-links{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+.proj-link{display:inline-flex;align-items:center;gap:.35rem;
+  padding:.35rem .75rem;border-radius:8px;font-size:.83rem;font-weight:700;
+  background:#f8fafc;border:1px solid #e2e8f0;color:#5d7a94;text-decoration:none;
+  transition:all .15s}
+.proj-link:hover{background:#eaf6fd;border-color:var(--blue-light);color:var(--blue)}
+
+/* Services teaser */
+.services-teaser{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:.6rem;padding:.85rem 1.4rem;margin:1.6rem 0;border-radius:14px;
+  background:#eaf6fd;border:1px solid #aed6f1;
+  cursor:pointer;text-decoration:none;transition:all .15s}
+.services-teaser:hover{background:#eaf6fd;border-color:#85c1e9;
+  transform:translateY(-1px)}
+.services-teaser span{color:#21618c;font-weight:800;font-size:.92rem}
+.services-chip{padding:.22rem .6rem;border-radius:999px;
+  background:#fff;border:1px solid #aed6f1;color:#21618c;font-size:.78rem;font-weight:700}
+
+/* Memories grid */
+.memories-section{margin:2rem 0}
+.memories-title{font-size:1rem;font-weight:800;color:#2c3e50;margin-bottom:.9rem;
+  display:flex;align-items:center;gap:.4rem}
+.memories-grid{
+  position:relative;overflow:hidden;padding:4px 0;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);
+          mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);
+}
+.memories-grid{display:flex;flex-direction:column;gap:14px}
+.mem-track{display:flex;gap:14px;width:max-content;animation:memScroll var(--mem-speed,45s) linear infinite}
+.mem-track.reverse{animation-direction:reverse}
+.memories-grid:hover .mem-track,.memories-grid:focus-within .mem-track,.memories-grid.paused .mem-track{animation-play-state:paused}
+@keyframes memScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mem-tile{
+  border-radius:14px;overflow:hidden;
+  position:relative;flex:0 0 auto;
+  height:200px;background:#eaf6fd;
+}
+.mem-pause{font:inherit;font-size:.82rem;font-weight:700;color:#1a5276;background:#fff;border:1px solid #d6e6f2;
+  border-radius:999px;padding:.32rem .8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem}
+.mem-pause:hover{border-color:#2980b9}
+@media(prefers-reduced-motion:reduce){
+  .memories-grid{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+  .mem-track{animation:none}
+  .mem-pause{display:none}
+}
+.mem-tile img{
+  display:block;height:100%;width:auto;max-width:none;
+  transition:transform .35s;
+}
+.mem-tile:hover img{transform:scale(1.06)}
+.mem-tile::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(15,23,42,.78) 0%,rgba(15,23,42,.25) 42%,transparent 68%);
+  pointer-events:none;
+  z-index:1;
+}
+.mem-caption{
+  position:absolute;left:0;right:0;bottom:0;
+  z-index:2;padding:.55rem .7rem .5rem;
+  text-align:left;
+  color:#fff;font-weight:700;font-size:.78rem;line-height:1.3;
+  background:rgba(12,28,44,.78);
+}
+
+/* ── Responsive ── */
+@media(max-width:680px){
+  .hero{grid-template-columns:1fr;gap:1.5rem}
+  .hero-photo-card{height:auto;position:static}
+  .hero-photo-wrap{flex-direction:column;align-items:center;gap:1rem}
+  .hero-social{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+  .hero-social a{font-size:.8rem;padding:.45rem .55rem}
+  .hero-social a .soc-icon{width:28px;height:28px;font-size:.9rem}
+  .hero-photo{width:100px;height:100px}
+  .hero-name{font-size:1.4rem}
+  .hero-bio p{text-align:left}
+  .mem-tile{height:140px}
+  .memories-grid,.mem-track{gap:10px}
+  .mem-caption{font-size:.66rem;padding:.3rem .5rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+</style>
+
+<!-- ── HERO ─────────────────────────────────────── -->
+<div class="hero">
+
+  <!-- Top: round photo with text ring, name, role, location and profile links -->
+  <header class="hero-top" data-reveal>
+    <!--
+      PROFILE PHOTO: change the src below to your photo filename.
+      File must be in assets/img/ with NO SPACES in the name.
+    -->
+    <!-- Photo with a turning text ring. To change the ring text, edit the
+         textPath line below (keep it three times so it fills the circle). -->
+    <div class="hero-ring">
+      <svg class="ring-text" viewBox="0 0 260 260" role="img" aria-label="Tiny Artificial Intelligence">
+        <defs><path id="ring-path" d="M130,130 m-114,0 a114,114 0 1,1 228,0 a114,114 0 1,1 -228,0"/></defs>
+        <text><textPath href="#ring-path" textLength="712" lengthAdjust="spacing">Tiny Artificial Intelligence · Tiny Artificial Intelligence · Tiny Artificial Intelligence ·</textPath></text>
+      </svg>
+      <img class="hero-photo"
+           src="/assets/img/Babul-round.jpg"
+           alt="Md Babul Islam"
+           data-zoom data-full="/assets/img/Babul.jpg"
+           onerror="this.style.opacity='0.3'">
+    </div>
+    <div class="hero-head">
+      <h1 class="hero-name">About Babul</h1>
+      <div class="hero-role">Research Fellow · ICAR-CNR</div>
+      <div class="hero-loc"><i class="fas fa-map-marker-alt"></i> Rende, Cosenza, Italy</div>
+      <div class="hero-social">
+        <a href="https://scholar.google.com/citations?user=Zaf5EhQAAAAJ" target="_blank" rel="noopener">
+          <span class="soc-icon"><i class="ai ai-google-scholar"></i></span> Google Scholar</a>
+        <a href="https://github.com/babulcseian" target="_blank" rel="noopener">
+          <span class="soc-icon"><i class="fab fa-github"></i></span> GitHub</a>
+        <a href="https://www.linkedin.com/in/babulcseian/" target="_blank" rel="noopener">
+          <span class="soc-icon"><i class="fab fa-linkedin"></i></span> LinkedIn</a>
+        <a href="https://orcid.org/0000-0003-1054-3036" target="_blank" rel="noopener">
+          <span class="soc-icon"><i class="fab fa-orcid"></i></span> ORCID</a>
+        <a href="https://www.webofscience.com/wos/author/record/AFA-6874-2022" target="_blank" rel="noopener">
+          <span class="soc-icon"><i class="ai ai-clarivate"></i></span> Web of Science</a>
+        <a href="/publications/Md_Babul_Islam_CV_2023.pdf" target="_blank" rel="noopener">
+          <span class="soc-icon"><i class="fas fa-file-alt"></i></span> Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Bio -->
+  <div class="hero-bio" data-reveal>
+    <p>A research enthusiast who completed his Ph.D. with a fully funded scholarship at the School of ICT,
+      <a href="https://dottorato.dimes.unical.it/students/md-babul-islam">University of Calabria (Italy)</a>,
+      and <a href="https://www.ucd.ie/">University College Dublin (Ireland)</a>.
+      He holds an M.Sc. in Information Engineering from Huzhou University, China, and a B.Sc. in Computer Science
+      and Engineering from City University, Bangladesh. He has experience in both academia and industry, having worked
+      as a lecturer and later as a data scientist in China, with research at the core of his interests.</p>
+
+    <p>His constant passion for learning and sharing knowledge keeps his technical background strong, and he enjoys
+      immersing himself in new ideas and innovations. His broad research interests are <strong>TinyML</strong>,
+      <strong>applied deep learning</strong>, <strong>edge AI</strong>, <strong>digital twins</strong>,
+      <strong>smart buildings</strong> and <strong>smart agriculture</strong>.</p>
+
+    <div class="kw-groups">
+      <div class="kw">
+        <h3><i class="fas fa-microchip"></i> Tiny and edge AI</h3>
+        <ul><li>TinyAI and TinyML</li><li>Tiny federated learning</li><li>Privacy-preserving learning</li></ul>
+      </div>
+      <div class="kw">
+        <h3><i class="fas fa-project-diagram"></i> Models</h3>
+        <ul><li>Time-series forecasting</li><li>Temporal convolutional networks</li><li>Customized transformers</li></ul>
+      </div>
+      <div class="kw">
+        <h3><i class="fas fa-building"></i> Applications</h3>
+        <ul><li>IoT energy efficiency</li><li>Smart buildings and digital twins</li><li>Smart agriculture</li></ul>
+      </div>
+    </div>
+
+    <div class="hero-more">
+    <div class="hero-story">
+    <p>In his Ph.D., he worked on two real-world projects. The first, based in Italy, focused on smart building occupancy
+      and indoor temperature prediction, including multi-step forecasting with Tiny AI models under resource constraints,
+      using a real-time HVAC dataset from AEI Energia and the ICAR-CNR Smart Laboratory
+      (<a href="https://github.com/babulcseian/babulcseian.github.io/blob/main/PhD%20Dataset/readme.md">dataset, code and papers</a>).</p>
+
+    <p>The second, the ISMON project at University College Dublin, Ireland, involved soil moisture forecasting for smart
+      agriculture with Tiny AI models (<a href="https://babulcseian.github.io/soil_sensors_data/">dataset and project description</a>).</p>
+
+    <p>His Ph.D. tutors were <a href="https://www.icar.cnr.it/persone/guerrieri/">Dr. Antonio Guerrieri</a>, Raffaele Gravina,
+      <a href="https://people.ucd.ie/declan.delaney">Declan Delaney</a> and Giancarlo Fortino.</p>
+
+    </div>
+
+    <div class="current">
+      <div class="cur-head">
+        <span class="cur-label">Current research</span>
+        <span class="cur-status"><span class="cur-dot"></span>Ongoing at ICAR-CNR</span>
+      </div>
+      <h3 class="cur-title">Tiny Federated Learning for Smart Buildings</h3>
+      <p>He is developing tiny federated learning methods for smart buildings. Small deep learning models are trained
+        directly on low-power IoT devices in each room or building, and only model updates are shared and combined,
+        never the raw sensor data. This keeps occupants' data private, cuts network traffic and energy use, and lets
+        each model adapt to its own space.</p>
+      <ul class="cur-list">
+        <li><i class="fas fa-thermometer-half"></i><span>Forecasting indoor temperature and occupancy with lightweight models (temporal convolutional networks, transformers) that run on microcontrollers.</span></li>
+        <li><i class="fas fa-network-wired"></i><span>Federated training across rooms and buildings, with pruning and quantization to reduce memory and communication.</span></li>
+        <li><i class="fas fa-user-shield"></i><span>Privacy-preserving learning on real HVAC and sensor data from AEI Energia and the ICAR-CNR smart lab.</span></li>
+        <li><i class="fas fa-route"></i><span>Next steps: human activity recognition and TinyLLMs for smarter HVAC control.</span></li>
+      </ul>
+    </div>
+
+    <div class="proj-links">
+      <a class="proj-link" href="https://github.com/babulcseian/babulcseian.github.io/blob/main/PhD%20Dataset/readme.md" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset &amp; Code</a>
+      <a class="proj-link" href="https://babulcseian.github.io/soil_sensors_data/" target="_blank" rel="noopener"><i class="fas fa-seedling"></i> Soil Sensors Project</a>
+      <a class="proj-link" href="/publications"><i class="fas fa-book-open"></i> Publications</a>
+    </div>
+    </div><!-- /hero-more -->
+  </div>
+</div><!-- /hero -->
+
+<!-- SERVICES TEASER (hidden. To show it again, delete the first and the last line of this block)
+<a class="services-teaser" href="/services">
+  <span> Babul's Project </span>
+  <span class="services-chip">Journal Reviewer</span>
+  <span class="services-chip">PC Member</span>
+  <span class="services-chip">Research Collaboration</span>
+</a>
+-->
+
+<!-- ── RESEARCH PROJECTS (data: _data/projects.csv) ── -->
+<!--
+  RESEARCH PROJECTS (shown on the Home page)
+  ==========================================
+  Reads from _data/projects.csv. One row per project, shown in row order.
+
+    title         project title
+    place         company / institute / country
+    period        free text, e.g. "June 2023 to Present"
+    status        Ongoing or Completed (exact spelling)
+    description   one or two plain sentences
+    link1_text / link1_url   button (optional), up to link3
+    icon          Font Awesome icon, e.g. "fas fa-building", "fas fa-seedling",
+                  "fas fa-microchip" (see fontawesome.com/v5/search)  (optional)
+-->
+<style>
+.rp-filter{display:flex;gap:.4rem;flex-wrap:wrap;margin:-.4rem 0 1.2rem}
+.rp-filter button{padding:.36rem .9rem;border-radius:999px;font-size:.84rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--border);background:#fff;color:var(--muted);transition:all .15s}
+.rp-filter button:hover{border-color:var(--blue-light);color:var(--blue-dark)}
+.rp-filter button.active{background:var(--blue-dark);border-color:var(--blue-dark);color:#fff}
+.rp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.rp-card{position:relative;display:flex;flex-direction:column;padding:1.2rem 1.25rem 1.1rem;border-radius:16px;
+  background:#fff;border:1px solid #e3ecf2;transition:border-color .2s,box-shadow .25s}
+.rp-card[hidden]{display:none}
+.rp-card:hover{border-color:var(--blue-light);box-shadow:0 12px 30px rgba(41,128,185,.12)}
+.rp-top{display:flex;align-items:center;gap:.8rem;margin-bottom:.75rem}
+.rp-icon{width:46px;height:46px;flex-shrink:0;border-radius:13px;display:grid;place-items:center;
+  background:var(--blue-bg);color:var(--blue);font-size:1.15rem;transition:background .25s,color .25s,transform .25s}
+.rp-card:hover .rp-icon{background:var(--blue);color:#fff;transform:rotate(-6deg)}
+.rp-status{margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;padding:.22rem .65rem;border-radius:999px;
+  font-size:.74rem;font-weight:800;background:#f1f5f9;color:#55687a}
+.rp-status.ongoing{background:#e8f6ee;color:#1e7a46}
+.rp-status.ongoing::before{content:"";width:7px;height:7px;border-radius:50%;background:#22a05a;animation:pulse 1.8s infinite}
+.rp-title{font-size:1.04rem;font-weight:800;line-height:1.35;color:var(--ink);margin:0 0 .35rem}
+.rp-meta{display:flex;flex-direction:column;gap:.15rem;font-size:.82rem;color:var(--muted);margin-bottom:.55rem}
+.rp-meta span{display:flex;align-items:baseline;gap:.45rem}
+.rp-meta i{width:12px;color:var(--blue);font-size:.75rem}
+.rp-desc{font-size:.9rem;color:#4b5b6b;line-height:1.6;margin:0 0 .8rem}
+.rp-links{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed #e3ecf2}
+.rp-link{display:inline-flex;align-items:center;gap:.35rem;padding:.32rem .7rem;border-radius:999px;font-weight:700;
+  font-size:.79rem;text-decoration:none;background:var(--blue-bg);border:1px solid var(--blue-light);color:var(--blue-dark);
+  transition:background .15s,color .15s}
+.rp-link:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.rp-link i{font-size:.68rem}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+@media(max-width:680px){.rp-grid{grid-template-columns:1fr}}
+</style>
+
+
+
+<div class="rp-section">
+  <div class="sec-head" data-reveal><h2><span class="ico"><i class="fas fa-flask"></i></span>Research Projects</h2></div>
+  <div class="rp-filter" role="group" aria-label="Filter projects" data-reveal>
+    <button type="button" class="active" data-st="all">All (6)</button>
+    <button type="button" data-st="Ongoing">Ongoing (3)</button>
+    <button type="button" data-st="Completed">Completed (3)</button>
+  </div>
+  <div class="rp-grid" data-stagger>
+    
+      
+      
+      
+      
+      
+      
+      
+      <article class="rp-card" data-reveal data-st="Ongoing">
+        <div class="rp-top">
+          <span class="rp-icon"><i class="fas fa-building"></i></span>
+          <span class="rp-status ongoing">Ongoing</span>
+        </div>
+        <h3 class="rp-title">AI for Energy Efficiency and Thermal Comfort</h3>
+        <div class="rp-meta">
+          <span><i class="fas fa-university"></i>Omnia Energia and Aeinnovation Energy (AEI Srl), Italy</span>
+          <span><i class="far fa-calendar"></i>June 2023 to Present</span>
+        </div>
+        <p class="rp-desc">Predictive models for indoor temperature and occupancy using indoor and outdoor sensor data from the AEI IoT lab. Pruning and quantization make them light enough for edge-cloud deployment, with a Digital Twin on top.</p>
+        
+        
+        <div class="rp-links">
+          <a class="rp-link" href="https://www.omniaenergia.it" target="_blank" rel="noopener">Omnia Energia <i class="fas fa-external-link-alt"></i></a>
+          <a class="rp-link" href="https://github.com/babulcseian/babulcseian.github.io/blob/main/PhD%20Dataset/readme.md" target="_blank" rel="noopener">Dataset & Code <i class="fas fa-external-link-alt"></i></a>
+          
+        </div>
+        
+      </article>
+      
+    
+      
+      
+      
+      
+      
+      
+      
+      <article class="rp-card" data-reveal data-st="Completed">
+        <div class="rp-top">
+          <span class="rp-icon"><i class="fas fa-seedling"></i></span>
+          <span class="rp-status">Completed</span>
+        </div>
+        <h3 class="rp-title">Soil Moisture Forecasting for Irish Agriculture</h3>
+        <div class="rp-meta">
+          <span><i class="fas fa-university"></i>University College Dublin, Ireland (visiting PhD)</span>
+          <span><i class="far fa-calendar"></i>June 2024 to January 2025</span>
+        </div>
+        <p class="rp-desc">TinyTransformer (SoilFormer) for energy-efficient soil moisture forecasting from field sensors. Partially funded by the Irish Government and Met Éireann, using data from the ISMON network.</p>
+        
+        
+        <div class="rp-links">
+          <a class="rp-link" href="https://www.met.ie" target="_blank" rel="noopener">Met Éireann <i class="fas fa-external-link-alt"></i></a>
+          <a class="rp-link" href="https://www.ucd.ie/agfood/newsandevents/news/irishsoilmoisturemonitoringnetworkismon" target="_blank" rel="noopener">ISMON Network <i class="fas fa-external-link-alt"></i></a>
+          <a class="rp-link" href="https://babulcseian.github.io/soil_sensors_data/" target="_blank" rel="noopener">Project Page <i class="fas fa-external-link-alt"></i></a>
+        </div>
+        
+      </article>
+      
+    
+      
+      
+      
+      
+      
+      
+      
+      <article class="rp-card" data-reveal data-st="Ongoing">
+        <div class="rp-top">
+          <span class="rp-icon"><i class="fas fa-cubes"></i></span>
+          <span class="rp-status ongoing">Ongoing</span>
+        </div>
+        <h3 class="rp-title">Digital Twin for Indoor Temperature and Occupancy</h3>
+        <div class="rp-meta">
+          <span><i class="fas fa-university"></i>ICAR-CNR (Italian National Research Council), Italy</span>
+          <span><i class="far fa-calendar"></i>January 2022 to Present</span>
+        </div>
+        <p class="rp-desc">Deep learning models validated for accuracy and reliability in the ICAR-CNR IoT lab rooms. The Digital Twin paradigm supports real-time monitoring, simulation and prediction.</p>
+        
+        
+        <div class="rp-links">
+          <a class="rp-link" href="https://www.icar.cnr.it" target="_blank" rel="noopener">ICAR-CNR <i class="fas fa-external-link-alt"></i></a>
+          <a class="rp-link" href="https://github.com/babulcseian/babulcseian.github.io/blob/main/PhD%20Dataset/readme.md" target="_blank" rel="noopener">Dataset & Code <i class="fas fa-external-link-alt"></i></a>
+          
+        </div>
+        
+      </article>
+      
+    
+      
+      
+      
+      
+      
+      
+      
+      <article class="rp-card" data-reveal data-st="Ongoing">
+        <div class="rp-top">
+          <span class="rp-icon"><i class="fas fa-microchip"></i></span>
+          <span class="rp-status ongoing">Ongoing</span>
+        </div>
+        <h3 class="rp-title">IoT Smart Home Management with TinyML</h3>
+        <div class="rp-meta">
+          <span><i class="fas fa-university"></i>PhD research, University of Calabria, Italy</span>
+          <span><i class="far fa-calendar"></i>November 2023 to Present</span>
+        </div>
+        <p class="rp-desc">TinyML and deep learning on smart-environment sensor data to predict indoor temperature and occupancy while keeping residents comfortable. Next steps: activity recognition, privacy preservation and TinyLLM for HVAC control.</p>
+        
+        
+      </article>
+      
+    
+      
+      
+      
+      
+      
+      
+      
+      <article class="rp-card" data-reveal data-st="Completed">
+        <div class="rp-top">
+          <span class="rp-icon"><i class="fas fa-heartbeat"></i></span>
+          <span class="rp-status">Completed</span>
+        </div>
+        <h3 class="rp-title">AI Healthcare with Deep Learning</h3>
+        <div class="rp-meta">
+          <span><i class="fas fa-university"></i>China</span>
+          <span><i class="far fa-calendar"></i>January 2023</span>
+        </div>
+        <p class="rp-desc">Deep learning models for classification and prediction tasks in smart healthcare environments, with a focus on smart hospitals.</p>
+        
+        
+      </article>
+      
+    
+      
+      
+      
+      
+      
+      
+      
+      <article class="rp-card" data-reveal data-st="Completed">
+        <div class="rp-top">
+          <span class="rp-icon"><i class="fas fa-credit-card"></i></span>
+          <span class="rp-status">Completed</span>
+        </div>
+        <h3 class="rp-title">Credit Card Fraud Detection</h3>
+        <div class="rp-meta">
+          <span><i class="fas fa-university"></i>China</span>
+          <span><i class="far fa-calendar"></i>June 2021</span>
+        </div>
+        <p class="rp-desc">Compared machine learning models on anonymized credit card transactions, with a focus on SMOTE and ADASYN synthetic data generation for imbalanced classes.</p>
+        
+        
+      </article>
+      
+    
+  </div>
+</div>
+<script>
+document.querySelectorAll('.rp-filter button').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var st = this.dataset.st;
+    document.querySelectorAll('.rp-filter button').forEach(function(b){ b.classList.toggle('active', b === btn); });
+    document.querySelectorAll('.rp-card').forEach(function(c){ c.hidden = !(st === 'all' || c.dataset.st === st); });
+  });
+});
+</script>
+
+
+<!-- ── LATEST NEWS ── -->
+<div class="sec-head" data-reveal><h2><span class="ico"><i class="fas fa-bullhorn"></i></span>Latest News</h2><a class="more-link" href="/news">All news <i class="fas fa-chevron-right" style="font-size:.7em"></i></a></div>
+<!--
+  NEWS SECTION
+  ============
+  Reads from _data/news.csv. Add ONE new row at the TOP (newest first):
+
+    date          e.g. "January 2026"  (the year is read from the end of this text)
+    headline      short title, e.g. "Paper Accepted at PiCom 2026"
+    description   one or two plain sentences, no HTML needed
+    location      e.g. "Hakodate, Japan"                          (optional)
+    link1_text    label for the first button, e.g. "PiCom 2026"   (optional)
+    link1_url     web address, or a file in this site such as
+                  publications/Certificate/my-certificate.pdf      (optional)
+    link2_text / link2_url   a second button                       (optional)
+    image         a picture for the card, e.g. /assets/img/paper/conf/DT4TP.jpg  (optional)
+                  Without a picture, the card shows an icon chosen from the headline:
+                  award/champion = trophy, accepted/paper = paper, reviewer = magnifier,
+                  committee/PC member = people, keynote/speaker = microphone, attended = calendar.
+
+  News is grouped by year automatically.
+  Home page: include news.html with limit=5 shows the 5 newest.
+  News page: include news.html without limit shows everything, with year buttons.
+-->
+<style>
+.news-years{display:flex;flex-wrap:wrap;gap:.45rem;margin:-.4rem 0 1.6rem}
+.news-years a{padding:.38rem .9rem;border-radius:999px;font-size:.85rem;font-weight:700;
+  background:#fff;border:1px solid var(--blue-light);color:var(--blue-dark);text-decoration:none;
+  transition:background .15s,color .15s}
+.news-years a:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.news-years a span{opacity:.65;font-weight:600;margin-left:.25rem}
+
+.news-year{position:relative;padding-left:44px;scroll-margin-top:90px}
+.news-year::before{content:"";position:absolute;left:15px;top:6px;bottom:0;width:2px;
+  background:linear-gradient(var(--blue-light),#e3edf5);transform-origin:top;transition:transform 1s ease}
+.js .news-year[data-reveal]::before{transform:scaleY(0)}
+.js .news-year.in::before{transform:scaleY(1)}
+.news-year[data-reveal]{opacity:1;transform:none}
+.news-year-badge{position:relative;display:inline-flex;align-items:center;gap:.5rem;margin:0 0 .9rem -44px;
+  padding:.3rem .85rem .3rem .35rem;border-radius:999px;background:var(--blue-dark);color:#fff;
+  font-weight:800;font-size:.95rem;box-shadow:0 4px 14px rgba(41,128,185,.25)}
+.news-year-badge i{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.2);
+  display:grid;place-items:center;font-size:.7rem}
+.news-year-badge small{font-weight:600;font-size:.78rem;color:#e3f0fa}
+
+.news-item{position:relative;margin:0 0 .85rem}
+.news-item::before{content:"";position:absolute;left:-35px;top:1.15rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--blue);box-shadow:0 0 0 4px var(--page-bg)}
+.news-card{display:grid;grid-template-columns:150px 1fr;gap:1rem;align-items:start;padding:.85rem;border-radius:12px;
+  background:#fff;border:1px solid #e3ecf2;transition:border-color .2s,box-shadow .2s}
+.news-media{width:150px;height:112px;border-radius:10px;overflow:hidden;position:relative;flex-shrink:0}
+.news-media img{width:100%;height:100%;object-fit:contain;background:#fff;border:1px solid #eef2f7;border-radius:10px;transition:transform .35s}
+.news-card:hover .news-media img{transform:scale(1.04)}
+.news-media.photo img{object-fit:cover}
+.news-art{width:100%;height:100%;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;
+  font-size:.72rem;font-weight:800;letter-spacing:.02em}
+.news-art i{font-size:1.9rem;transition:transform .35s}
+.news-card:hover .news-art i{transform:scale(1.12) rotate(-6deg)}
+.art-paper{background:#e8f2f9;color:#1a5276}
+.art-award{background:#fdf3dc;color:#8a5a00}
+.art-review{background:#e4f4f1;color:#0f5f55}
+.art-committee{background:#efecf9;color:#47388a}
+.art-talk{background:#fbe9ec;color:#8f2640}
+.art-event{background:#eef1f4;color:#3f566c}
+.news-body{min-width:0}
+.news-card:hover{border-color:var(--blue-light);box-shadow:0 8px 22px rgba(41,128,185,.10)}
+.news-date{font-size:.75rem;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.15rem}
+.news-headline{font-size:1rem;font-weight:800;color:var(--ink);margin:0 0 .25rem;line-height:1.4}
+.news-desc{font-size:.9rem;color:var(--muted);line-height:1.6;margin:0 0 .55rem}
+.news-btns{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.news-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.32rem .7rem;border-radius:999px;
+  font-weight:700;font-size:.8rem;border:1px solid var(--blue-light);background:var(--blue-bg);
+  color:var(--blue-dark);text-decoration:none;transition:background .15s,color .15s}
+.news-btn:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.news-btn.cert{background:#eef4f9;border-color:#c3d9e8;color:#1a5276}
+.news-btn.cert:hover{background:#1a5276;color:#fff;border-color:#1a5276}
+.news-location{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .65rem;border-radius:999px;
+  font-weight:700;font-size:.78rem;background:#fff8e6;border:1px solid #fbd98d;color:#8a5a00}
+.news-btn i,.news-location i{font-size:.72rem}
+@media(max-width:640px){
+  .news-year{padding-left:32px}
+  .news-year::before{left:10px}
+  .news-year-badge{margin-left:-32px}
+  .news-item::before{left:-27px}
+  .news-card{grid-template-columns:1fr;padding:.75rem}
+  .news-media{width:100%;height:150px}
+  .news-media.is-art{height:44px}
+  .news-art{flex-direction:row;justify-content:flex-start;padding:0 .8rem;gap:.55rem;font-size:.78rem}
+  .news-art i{font-size:1.05rem}
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<div class="news-wrap">
+
+
+  
+  
+    
+    
+    
+    <div class="news-year" id="news-2025" data-reveal>
+      <div class="news-year-badge"><i class="fas fa-calendar-alt"></i>2025</div>
+      <div data-stagger>
+  
+
+  
+  
+  
+  
+  
+  
+        
+        
+        
+        <div class="news-item" data-reveal>
+          <div class="news-card">
+            <div class="news-media">
+              <img src="/assets/img/paper/conf/Accepted.jpg" alt="Paper Accepted at PiCom 2025" data-zoom data-caption="Paper Accepted at PiCom 2025" loading="lazy">
+              
+            </div>
+            <div class="news-body">
+            <div class="news-date">July 2025</div>
+            <p class="news-headline">Paper Accepted at PiCom 2025</p>
+            <p class="news-desc">iTempDT: AI-Powered Digital Twin for Forecasting Indoor Temperature in Smart Buildings</p>
+            
+            <div class="news-btns">
+              <span class="news-location"><i class="fas fa-map-marker-alt"></i>Hakodate, Japan</span>
+              <a class="news-btn" href="https://cyber-science.org/2025/picom/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>23rd IEEE PiCom 2025</a>
+              
+            </div>
+            
+            </div>
+          </div>
+        </div>
+  
+
+  
+  
+
+  
+  
+  
+  
+  
+  
+        
+        
+        
+        <div class="news-item" data-reveal>
+          <div class="news-card">
+            <div class="news-media is-art">
+              <div class="news-art art-committee" aria-hidden="true"><i class="fas fa-users"></i>Committee</div>
+            </div>
+            <div class="news-body">
+            <div class="news-date">April 2025</div>
+            <p class="news-headline">Joined as PC Member at PiCom 2025</p>
+            <p class="news-desc">Serving on the program committee for a top applied AI and IoT conference.</p>
+            
+            <div class="news-btns">
+              <span class="news-location"><i class="fas fa-map-marker-alt"></i>Hakodate, Japan</span>
+              <a class="news-btn" href="https://cyber-science.org/2025/picom/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>PiCom 2025</a>
+              
+            </div>
+            
+            </div>
+          </div>
+        </div>
+  
+
+  
+  
+
+  
+  
+  
+  
+  
+  
+        
+        
+        
+        <div class="news-item" data-reveal>
+          <div class="news-card">
+            <div class="news-media">
+              <img src="/assets/img/paper/conf/edge-cloud.jpg" alt="Paper Accepted at ICHMS 2025" data-zoom data-caption="Paper Accepted at ICHMS 2025" loading="lazy">
+              
+            </div>
+            <div class="news-body">
+            <div class="news-date">March 2025</div>
+            <p class="news-headline">Paper Accepted at ICHMS 2025</p>
+            <p class="news-desc">Modeling the Edge-Cloud Continuum: a Brain-Computer Interface Case Study</p>
+            
+            <div class="news-btns">
+              <span class="news-location"><i class="fas fa-map-marker-alt"></i>Abu Dhabi, UAE</span>
+              <a class="news-btn" href="https://ieee-ichms.org/2025/index.html" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>5th IEEE ICHMS 2025</a>
+              
+            </div>
+            
+            </div>
+          </div>
+        </div>
+  
+
+  
+  
+    </div></div>
+    
+    
+    <div class="news-year" id="news-2024" data-reveal>
+      <div class="news-year-badge"><i class="fas fa-calendar-alt"></i>2024</div>
+      <div data-stagger>
+  
+
+  
+  
+  
+  
+  
+  
+        
+        
+        
+        <div class="news-item" data-reveal>
+          <div class="news-card">
+            <div class="news-media is-art">
+              <div class="news-art art-review" aria-hidden="true"><i class="fas fa-search"></i>Reviewer</div>
+            </div>
+            <div class="news-body">
+            <div class="news-date">December 2024</div>
+            <p class="news-headline">Selected as Reviewer at IJCNN</p>
+            <p class="news-desc">International Joint Conference on Neural Networks 2025.</p>
+            
+            <div class="news-btns">
+              <span class="news-location"><i class="fas fa-map-marker-alt"></i>Rome, Italy</span>
+              <a class="news-btn" href="https://ijcnn.org/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>IJCNN</a>
+              
+            </div>
+            
+            </div>
+          </div>
+        </div>
+  
+
+  
+  
+
+  
+  
+  
+  
+  
+  
+        
+        
+        
+        <div class="news-item" data-reveal>
+          <div class="news-card">
+            <div class="news-media">
+              <img src="/assets/img/paper/conf/DT4TP.jpg" alt="Paper Accepted: DT4TP at PICOM 2024" data-zoom data-caption="Paper Accepted: DT4TP at PICOM 2024" loading="lazy">
+              
+            </div>
+            <div class="news-body">
+            <div class="news-date">April 2024</div>
+            <p class="news-headline">Paper Accepted: DT4TP at PICOM 2024</p>
+            <p class="news-desc">A Deep Learning Based Digital Twin for Indoor Temperature Prediction in Smart Buildings</p>
+            
+            <div class="news-btns">
+              <span class="news-location"><i class="fas fa-map-marker-alt"></i>Boracay Island, Philippines</span>
+              <a class="news-btn" href="https://ieeexplore.ieee.org/abstract/document/10795414" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>PICOM 2024</a>
+              <a class="news-btn cert" href="https://ieeexplore.ieee.org/abstract/document/10795414" target="_blank" rel="noopener"><i class="fas fa-award"></i>Paper Acceptance</a>
+            </div>
+            
+            </div>
+          </div>
+        </div>
+  </div></div>
+
+</div>
+
+
+<!-- ── MEMORIES ────────────────────────────────────
+  HOW TO UPDATE PHOTOS:
+  1. Copy your photo into assets/img/ — filename must have NO SPACES
+     Good: "conference-italy-2024.jpg"   Bad: "my photo.jpg"
+  2. Add or replace a <div class="mem-tile"> block below
+  3. Set alt="" to describe the photo for accessibility
+  4. Set the text inside <span class="mem-caption"> — this is the
+     caption always shown as a small bar at the bottom of the photo
+  The photos scroll slowly in a loop (they pause when the mouse is over them).
+  Any number of tiles works.
+──────────────────────────────────────────────────── -->
+<div class="memories-section">
+  <div class="sec-head" data-reveal><h2><span class="ico"><i class="fas fa-camera"></i></span>Some Memories</h2>
+    <button type="button" class="mem-pause" aria-pressed="false"><i class="fas fa-pause"></i> <span>Pause</span></button></div>
+  <div class="memories-grid" data-marquee data-rows="2" data-gallery data-reveal>
+
+    <div class="mem-tile mem-wide">
+      <img src="/assets/img/Md-Babul-Islalam-Group.jpg"
+           alt="Group photo"
+           onerror="this.parentElement.style.display='none'">
+      <span class="mem-caption"> Master's Graduation Group Captured at Huzhou University, China</span>
+    </div>
+
+    <div class="mem-tile">
+      <img src="/assets/img/Md-Babul-Con.jpg"
+           alt="Conference"
+           onerror="this.parentElement.style.display='none'">
+      <span class="mem-caption"> Master's Graduation at Huzhou University, China</span>
+    </div>
+
+    <div class="mem-tile">
+      <img src="/assets/img/ISLAM-MD-BABUL.jpg"
+           alt="Graduation"
+           onerror="this.parentElement.style.display='none'">
+      <span class="mem-caption">Graduation Day</span>
+    </div>
+
+    <!-- <div class="mem-tile mem-wide">
+      <img src="/assets/img/Unical-and-CNR.jpg"
+           alt="UNICAL and CNR"
+           onerror="this.parentElement.style.display='none'">
+      <span class="mem-caption">University of Calabria &amp; ICAR-CNR</span>
+    </div> -->
+
+    <div class="mem-tile">
+      <img src="/assets/img/Md-Babul-Islam-with-Prof.jpg"
+           alt="With Professor"
+           onerror="this.parentElement.style.display='none'">
+      <span class="mem-caption">With My PhD Tutors at Unical</span>
+    </div>
+
+    <div class="mem-tile">
+      <img src="/assets/img/Md-Babul-Islam-Lab.jpg"
+           alt="Lab"
+           onerror="this.parentElement.style.display='none'">
+      <span class="mem-caption">SPEME Lab at EWSN Conference</span>
+    </div>
+
+    <!-- <div class="mem-tile">
+      <img src="/assets/img/Babul-Mosabber.jpg"
+           alt="With colleague"
+           onerror="this.parentElement.style.display='none'">
+      <span class="mem-caption">With a Colleague</span>
+    </div> -->
+
+  </div>
+</div>
+
+
+      <footer class="site-foot">
+  <div class="site-foot-icons">
+    
+      <a href="https://www.linkedin.com/in/babulcseian/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    
+      <a href="https://github.com/babulcseian" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+    
+      <a href="https://scholar.google.com/citations?user=Zaf5EhQAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+    
+      <a href="https://orcid.org/0000-0003-1054-3036" target="_blank" rel="noopener" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
+    
+      <a href="https://www.webofscience.com/wos/author/record/AFA-6874-2022" target="_blank" rel="noopener" aria-label="Web of Science"><i class="ai ai-clarivate"></i></a>
+    
+  </div>
+  <p>&copy; 2026 Md Babul Islam &middot; Last updated December 2026</p>
+</footer>
+
+    </div>
+    <script src="/assets/js/site.js?v=1797376740"></script>
+  </body>
+</html>
